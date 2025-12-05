@@ -106,3 +106,4 @@ export default function SearchBox({ onSearch }: SearchBoxProps) {
   );
 }
 
+

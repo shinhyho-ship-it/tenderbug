@@ -10,7 +10,7 @@ export default function LandingPage() {
       <HeroSection />
 
       {/* Overview Section */}
-      <section className="flex flex-col gap-12 items-center justify-center px-4 sm:px-16 py-16 w-full">
+      <section className="flex flex-col md:gap-12 gap-3 items-center justify-center px-4 sm:px-16 py-16 w-full">
         {/* Desktop Title Container */}
         <div className="hidden md:flex flex-col gap-1.5 items-start text-center w-full max-w-[1072px]">
           <h2 className="font-bold text-[32px] leading-[40px] text-gray-900 w-full">
@@ -31,7 +31,7 @@ export default function LandingPage() {
           </p>
         </div>
 
-        <div className="flex flex-col gap-2.5 items-start px-0 py-8 w-full max-w-[1072px]">
+        <div className="flex flex-col gap-2.5 items-start px-0 w-full max-w-[1072px] md:pt-0 pb-8">
           <OverviewSection />
         </div>
       </section>
